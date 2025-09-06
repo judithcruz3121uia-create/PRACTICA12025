@@ -1,0 +1,17 @@
+h1{
+    border-bottom: 2px solid rebeccapurple;
+ 
+ }
+ h2{
+     border:2px solid #aaa
+ }
+ #datos{
+     border-top: 4px dotted #f00;
+     border-bottom: 4px dotted #f00;
+     background-color: blue;
+ 
+ }
+ #contenido{
+     border: 2px dashed #0f0
+ }
+ 
